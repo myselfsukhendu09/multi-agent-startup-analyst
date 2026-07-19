@@ -1,0 +1,27 @@
+{
+  "last_summary": {
+    "company_name": "The Startup",
+    "mission": "The Startup builds a data-driven solution that helps businesses operate more efficiently.",
+    "product_summary": "A data-driven platform automating workflows for mid-market customers.",
+    "founding_team": [
+      "CEO \u2014 ex-Product lead",
+      "CTO \u2014 former engineer at BigTech",
+      "Head of Sales \u2014 sector veteran"
+    ],
+    "traction": {
+      "mrr_usd": 190948,
+      "customers": 70,
+      "growth_rate": 72
+    },
+    "funding_history": [
+      {
+        "round": "Seed",
+        "amount": "$1.2M",
+        "date": "2023"
+      }
+    ],
+    "news_summary": "Recent coverage highlights product launch and early enterprise traction.",
+    "confidence": 0.75
+  },
+  "_updated_at": "2026-07-19T01:51:51.849977"
+}
